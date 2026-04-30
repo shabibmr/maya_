@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Maya",
+    "slug": "maya",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0e0d10",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bhaviavelayudhan.bac06b686a51eabf0be55379d7b2d3a6",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Maya needs microphone access to hear your thoughts and organize them for you."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0e0d10"
+      },
+      "package": "com.maya.app",
+      "permissions": ["RECORD_AUDIO", "RECEIVE_BOOT_COMPLETED", "VIBRATE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}

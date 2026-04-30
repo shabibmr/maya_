@@ -1,0 +1,2 @@
+import { SpeakScreen } from '../src/screens/SpeakScreen';
+export default SpeakScreen;
